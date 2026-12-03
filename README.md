@@ -1,45 +1,30 @@
-<div>
-<img src="https://capsule-render.vercel.app/api?type=wave&color=auto&height=300&section=header&text=HJ's_GitHub!&fontSize=90&animation=fadeIn" /> 
-</div>
+# 방효진 · Frontend Developer
 
-<div align=center>
+서비스를 배포한 뒤에도 사용자의 불편함을 살피고 개선하는 프론트엔드 개발자를 지향합니다.
 
-## 👩🏻‍💻 coding
-https://hyojin-bang.vercel.app/
+2018년 HTML 홈페이지를 만들며 프로그래밍을 시작했습니다. 웹 개발 학습, 소프트웨어 전공과 팀 프로젝트를 거쳐 최근에는 React·Next.js·TypeScript 기반 서비스와 AI·AX 프로젝트를 개발하고 있습니다. 신입 개발자로서 구현 과정과 제가 담당한 범위를 함께 기록합니다.
 
+**주력 기술** · React, Next.js, TypeScript, JavaScript, HTML/CSS, Supabase
 
-</div>
-<div align=center>
-<!-- <a href="https://www.instagram.com/lllillly_03/">
-    <img src="http://img.shields.io/badge/-Instagram-purple?style=flat&logo=Instagram&link=https://www.instagram.com/lllillly_03/" style="height : auto; margin-left : 20px; margin-right : 20px;"/>
-</a> -->
+**함께 활용한 기술** · Vite, Tailwind CSS, Ant Design, FastAPI, GraphQL, Vitest, Playwright
 
-	
-<a href="mailto:nijoyh0503@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-d14836?style=flat-square&logo=Gmail&logoColor=white&link=mailto:nijoyh0503@gmail.com" style="height : auto; margin-left : 20px; margin-right : 20px;"/>
-</a>
-	
-<div align="center">
-  <h3>📚 Tech Stack 📚</h3>
-</div>
-<!-- java spring python mysql javascript nodejs react styledcomponents mongoDB graphql redux firebase -->
-<div align="center"> 
-	<img src="https://img.shields.io/badge/react-61DAFB?style=flat-square&logo=react&logoColor=white" />
-	<img src="https://img.shields.io/badge/node.js-5FA04E?style=flat-square&logo=nodedotjs&logoColor=white" />
-	<img src="https://img.shields.io/badge/Java-007396?style=flat&logo=Conda-Forge&logoColor=white" />
-	<img src="https://img.shields.io/badge/Python-3776AB?style=flat&logo=Python&logoColor=white"/>
-	<img src="https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=MySQL&logoColor=white"/>
-	<br>
-	<img src="https://img.shields.io/badge/JavaScript-D7DF01?style=flat&logo=JavaScript&logoColor=white" />
-	<img src="https://img.shields.io/badge/styledcomponents-DB7093?style=flat&logo=styledcomponents&logoColor=white"/>
-	<img src="https://img.shields.io/badge/Spring-6DB33F?style=flat&logo=Spring&logoColor=white" />
-	<br>
-	<img src="https://img.shields.io/badge/mongodb-47A248?style=flat&logo=mongodb&logoColor=white"/>
-	<img src="https://img.shields.io/badge/graphql-E10098?style=flat&logo=graphql&logoColor=white"/>
-	<img src="https://img.shields.io/badge/redux-764ABC?style=flat&logo=redux&logoColor=white"/>
-	<img src="https://img.shields.io/badge/firebase-DD2C00?style=flat&logo=firebase&logoColor=white"/>
-</div>
+## 대표 프로젝트
 
-</div>
+| 프로젝트 | 제가 담당한 내용 |
+|---|---|
+| [MODO WORK](https://github.com/lllillly/modo-work) | AX 인턴십 교육 운영 포털의 프론트엔드·UI/UX. 역할별 업무 화면, 문서 검색과 근거 기반 답변 UI를 구현했습니다. 백엔드·NLP·인프라는 팀원이 담당했습니다. |
+| [PORTY](https://github.com/lllillly/porty-ai-campus) | 대학 정보 AI 챗봇. 팀 버전에서 프론트엔드·API 연동을 맡았고, v2는 검색·인증·배포 구조를 개인 프로젝트로 다시 설계했습니다. |
+| [TiKi](https://github.com/FRONTENDBOOTCAMP-17th/tiki) | Next.js·TypeScript·Supabase 기반 공연 예매 팀 프로젝트. 판매자 대시보드와 예매 관리 등 담당 화면을 구현했습니다. |
+| [Latte_BnB](https://github.com/FRONTENDBOOTCAMP-17th/Latte_BnB) | JavaScript 기반 숙박 예약 팀 프로젝트. 숙소 상세, 예약 캘린더, 프로필 UI 등을 구현했습니다. API 종료 후 화면과 구현 기록을 포트폴리오에서 제공합니다. |
 
-<img src="https://capsule-render.vercel.app/api?type=wave&color=auto&height=300&section=footer" />
+## 개발 기록
+
+- **2018** · HTML·CSS 홈페이지로 프로그래밍 입문
+- **2019–2021** · Java·React·Node.js 웹 개발과 Python 학습
+- **2022–2026.02** · 소프트웨어 전공과 팀 프로젝트
+- **2025–2026** · 학부연구 활동과 대학 정보 챗봇 프로젝트
+- **2026** · React·Next.js·TypeScript 서비스, 개인 AI 서비스 리빌드, AX 인턴십
+
+AI 코딩 도구를 반복 구현·리팩터링·검증 보조에 활용하고, 사용 범위와 확인한 결과를 프로젝트 문서에 구분해 기록합니다.
+
+[포트폴리오](https://hyojin-bang.vercel.app/) · [이메일](mailto:nijoyh0503@gmail.com)
