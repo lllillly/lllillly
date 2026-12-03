@@ -118,7 +118,7 @@
 <table>
   <tr>
     <td width="20%">2026.10&nbsp;- 2026.11</td>
-    <td width="80%"><b>주식회사 샤이닝라이언, 프론트엔드와 UI/UX 인턴</b><br>교육 운영 업무 포털 MODO WORK의 화면 설계와 프론트엔드 개발, 테스트 케이스 54건 검증</td>
+    <td width="80%"><img src="images/line.png" width="100%" align="left" alt=""><b>주식회사 샤이닝라이언, 프론트엔드와 UI/UX 인턴</b><br>교육 운영 업무 포털 MODO WORK의 화면 설계와 프론트엔드 개발, 테스트 케이스 54건 검증</td>
   </tr>
   <tr>
     <td width="20%">2025.01&nbsp;- 2026.01</td>
@@ -135,7 +135,7 @@
 <table>
   <tr>
     <td width="20%">2025.12&nbsp;- 2026.07</td>
-    <td width="80%"><b>멋쟁이사자처럼 프론트엔드 부트캠프 17기 수료</b><br>React, TypeScript, Next.js 학습, 팀 프로젝트 Latte_BnB와 TiKi 개발</td>
+    <td width="80%"><img src="images/line.png" width="100%" align="left" alt=""><b>멋쟁이사자처럼 프론트엔드 부트캠프 17기 수료</b><br>React, TypeScript, Next.js 학습, 팀 프로젝트 Latte_BnB와 TiKi 개발</td>
   </tr>
   <tr>
     <td width="20%">2025.08&nbsp;- 2026.01</td>
@@ -156,7 +156,7 @@
 <table>
   <tr>
     <td width="20%">2018</td>
-    <td width="80%">HTML, CSS로 <a href="https://github.com/lllillly/version01">첫 홈페이지</a> 제작</td>
+    <td width="80%"><img src="images/line.png" width="100%" align="left" alt="">HTML, CSS로 <a href="https://github.com/lllillly/version01">첫 홈페이지</a> 제작</td>
   </tr>
   <tr>
     <td width="20%">2019&nbsp;- 2021</td>
