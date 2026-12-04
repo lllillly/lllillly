@@ -12,7 +12,7 @@
 <table>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/lllillly/modo-work"><img src="images/modo.png" width="100%" alt="MODO WORK 화면"></a><br><br>
+      <a href="https://github.com/lllillly/modo-work"><img src="images/modo.webp" width="100%" alt="MODO WORK 화면"></a><br><br>
       <b>MODO WORK</b><br>
       교육 운영 업무 포털<br>
       프론트엔드 단독, UI/UX 설계<br>
