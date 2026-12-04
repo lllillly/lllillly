@@ -51,21 +51,6 @@
   </tr>
 </table>
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://frontend-ai-toolkit.vercel.app"><img src="images/toolkit.png" width="100%" alt="Frontend AI Toolkit 화면"></a>
-    </td>
-    <td width="50%">
-      <b>Frontend AI Toolkit</b><br>
-      필요한 React 코드를 검색해서 쓰는 모음집<br>
-      Codex를 활용한 개인 학습 프로젝트<br>
-      <sub>React, TypeScript</sub><br><br>
-      <a href="https://frontend-ai-toolkit.vercel.app">사이트</a>
-    </td>
-  </tr>
-</table>
-
 ### Skills
 
 <table>
@@ -172,6 +157,6 @@
   </tr>
   <tr>
     <td width="20%">2026</td>
-    <td width="80%">React, Next.js, TypeScript 서비스 개발, 인턴십</td>
+    <td width="80%">React, Next.js, TypeScript 서비스 개발, 인턴십<br>개인 학습: Codex를 활용한 React 코드 모음집 <a href="https://frontend-ai-toolkit.vercel.app">Frontend AI Toolkit</a> 제작</td>
   </tr>
 </table>
