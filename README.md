@@ -106,6 +106,10 @@
     <td width="80%"><img src="images/line.png" width="100%" align="left" alt=""><b>주식회사 샤이닝라이언, 프론트엔드와 UI/UX 인턴</b><br>교육 운영 업무 포털 MODO WORK의 화면 설계와 프론트엔드 개발, 테스트 케이스 54건 검증</td>
   </tr>
   <tr>
+    <td width="20%">2026.10&nbsp;- 2026.12</td>
+    <td width="80%"><img src="images/line.png" width="100%" align="left" alt=""><b>정보처리기사 취득</b><br>정보처리기사 필기, 실기 합격</td>
+  </tr>
+  <tr>
     <td width="20%">2025.01&nbsp;- 2026.01</td>
     <td width="80%"><b>BITLAB 학부연구생</b><br>RAG 기반 대학 맞춤형 챗봇 연구, 학술대회 논문 작성과 발표</td>
   </tr>
